@@ -1,0 +1,22 @@
+@charset "utf-8";
+body {
+    width: 1281px;
+    height: 1025px;
+    padding-left: auto;
+    padding-right: auto;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #000000;
+    color: #020202;
+}
+.principal {
+    width: 1281px;
+    height: 1025px;
+    margin-left: auto;
+    margin-right: auto;
+    background-image: url(imagenes/dondecomprarr.png);
+}
+nav {
+    padding-top: 323px;
+    color: #FFFFFF;
+}

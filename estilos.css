@@ -1,0 +1,33 @@
+@charset "utf-8";
+.principal {
+    background-image: url(imagenes/principalr.png);
+    height: 2048px;
+    width: 1280px;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: -7px;
+}
+body {
+    background-color: #000000;
+}
+header {
+    color: #FFFFFF;
+    font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", serif;
+    font-weight: bold;
+}
+footer {
+    color: #081ADB;
+    font-family: Baskerville, "Palatino Linotype", Palatino, "Century Schoolbook L", "Times New Roman", serif;
+    text-align: center;
+    padding-top: 935px;
+    font-variant: normal;
+    font-weight: bold;
+}
+a:link {
+    color: #081ADB;
+}
+nav {
+    padding-top: 100px;
+    color: #FFFFFF;
+    margin-top: 0px;
+}
